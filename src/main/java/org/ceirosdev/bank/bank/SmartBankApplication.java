@@ -8,13 +8,13 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class HelloApplication extends Application {
+public class SmartBankApplication extends Application {
 
   @Override
   public void start(Stage stage) throws IOException {
 
     FXMLLoader fxmlLoader = new FXMLLoader(
-        HelloApplication.class.getResource(
+        SmartBankApplication.class.getResource(
             "view/main-view.fxml"
         )
     );
