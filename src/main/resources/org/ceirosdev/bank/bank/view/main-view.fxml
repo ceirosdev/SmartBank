@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/26"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.ceirosdev.bank.bank.controller.MainController"
+            prefWidth="1100"
+            prefHeight="750"
+            style="-fx-background-color: #F4F6F9;">
+
+    <left>
+        <fx:include fx:id="sidebar"
+                    source="components/sidebar.fxml"/>
+    </left>
+
+    <top>
+        <fx:include fx:id="header"
+                    source="components/header.fxml"/>
+    </top>
+
+    <center>
+        <StackPane fx:id="contentArea"/>
+    </center>
+
+</BorderPane>

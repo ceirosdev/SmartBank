@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.ceirosdev.bank.bank.controller.SidebarController"
+      spacing="15"
+      prefWidth="210"
+      style="-fx-background-color: #142D4E;">
+
+    <padding>
+        <Insets top="30" right="15" bottom="20" left="15"/>
+    </padding>
+
+    <Label text="SMARTBANK"
+           style="-fx-text-fill: white;
+                  -fx-font-size: 23px;
+                  -fx-font-weight: bold;"/>
+
+    <Label text="GESTIÓN BANCARIA"
+           style="-fx-text-fill: #AFC2D8;
+                  -fx-font-size: 10px;"/>
+
+    <Label text="MENÚ PRINCIPAL"
+           style="-fx-text-fill: #AFC2D8;
+                  -fx-font-size: 11px;"/>
+
+    <Button text="Inicio" onAction="#mostrarInicio"
+            maxWidth="Infinity"/>
+
+    <Button text="Clientes" onAction="#mostrarClientes"
+            maxWidth="Infinity"/>
+
+    <Button text="Cuentas" onAction="#mostrarCuentas"
+            maxWidth="Infinity"/>
+
+    <Button text="Transferencias" onAction="#mostrarTransferencias"
+            maxWidth="Infinity"/>
+
+    <Button text="Operaciones" onAction="#mostrarOperaciones"
+            maxWidth="Infinity"/>
+
+    <Button text="Informes" onAction="#mostrarInformes"
+            maxWidth="Infinity"/>
+
+</VBox>
